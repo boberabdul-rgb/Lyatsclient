@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.lyats.lyatsclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

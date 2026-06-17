@@ -1,0 +1,79 @@
+
+> Configure project :
+Fabric Loom: 1.7.4
+
+> Task :compileJava FAILED
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:42: error: method renderBackground in class Screen cannot be applied to given types;
+        this.renderBackground(context);
+            ^
+  required: DrawContext,int,int,float
+  found:    DrawContext
+  reason: actual and formal argument lists differ in length
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:206: error: invalid method reference
+            .filter(Module::isEnabled).count();
+                    ^
+  cannot find symbol
+    symbol:   method isEnabled(T)
+    location: class Module
+  where T is a type-variable:
+    T extends Object declared in interface Stream
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:227: error: cannot find symbol
+            int moduleColor = module.isEnabled() ? COLOR_NEON_GREEN : COLOR_NEON_RED;
+                                    ^
+  symbol:   method isEnabled()
+  location: variable module of type Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:228: error: cannot find symbol
+            int bgColor = module.isEnabled() ? 0x1500ff88 : 0x15ff0066;
+                                ^
+  symbol:   method isEnabled()
+  location: variable module of type Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:236: error: cannot find symbol
+                "█ " + module.getName().toUpperCase(),
+                             ^
+  symbol:   method getName()
+  location: variable module of type Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:244: error: cannot find symbol
+            String status = module.isEnabled() ? "⚡ ENABLED" : "⊘ DISABLED";
+                                  ^
+  symbol:   method isEnabled()
+  location: variable module of type Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:262: error: cannot find symbol
+            if (module.isEnabled()) {
+                      ^
+  symbol:   method isEnabled()
+  location: variable module of type Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:281: error: cannot find symbol
+        long enabledCount = moduleManager.getAllModules().stream().filter(Module::isEnabled).count();
+                                         ^
+  symbol:   method getAllModules()
+  location: variable moduleManager of type ModuleManager
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:281: error: invalid method reference
+        long enabledCount = moduleManager.getAllModules().stream().filter(Module::isEnabled).count();
+                                                                          ^
+  cannot find symbol
+    symbol:   method isEnabled()
+    location: class Module
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:284: error: cannot find symbol
+            "⚡ CYBERPUNK EDITION | ACTIVE: " + enabledCount + "/" + moduleManager.getAllModules().size(),
+                                                                                 ^
+  symbol:   method getAllModules()
+  location: variable moduleManager of type ModuleManager
+/home/ivan/lyatsclient/src/main/java/com/lyats/lyatsclient/VisualClientScreen.java:295: error: cannot find symbol
+        return moduleManager.getAllModules();
+                            ^
+  symbol:   method getAllModules()
+  location: variable moduleManager of type ModuleManager
+11 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 3s
+1 actionable task: 1 executed

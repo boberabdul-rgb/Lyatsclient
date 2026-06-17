@@ -1,0 +1,3 @@
+/home/ivan/lyatsclient/cpp/build/CMakeFiles/lyatsclient.dir
+/home/ivan/lyatsclient/cpp/build/CMakeFiles/edit_cache.dir
+/home/ivan/lyatsclient/cpp/build/CMakeFiles/rebuild_cache.dir

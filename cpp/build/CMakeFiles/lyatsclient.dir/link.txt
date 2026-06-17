@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared -Wl,--dependency-file=CMakeFiles/lyatsclient.dir/link.d -Wl,-soname,liblyatsclient.so -o liblyatsclient.so CMakeFiles/lyatsclient.dir/src/lyatsclient.cpp.o

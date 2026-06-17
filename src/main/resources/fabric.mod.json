@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lyatsclient",
+  "version": "1.0.0",
+  "name": "LyatsClient",
+  "description": "Minecraft 1.21.4 client with C++ optimization",
+  "authors": ["Lyats"],
+  "contact": {
+    "homepage": "https://github.com/lyats/lyatsclient"
+  },
+  "license": "MIT",
+  "icon": "assets/lyatsclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.lyats.lyatsclient.LyatsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
